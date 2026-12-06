@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .font-pixel {
+        font-family: "Courier New", Courier, monospace;
+        font-weight: bold;
+    }
+}
+
+/* Custom Pixel Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #2d3748;
+}
+::-webkit-scrollbar-thumb {
+    background: #e2e8f0;
+    border-radius: 4px;
+}
